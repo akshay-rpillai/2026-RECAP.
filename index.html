@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MY 2026 — A YEAR IN REVIEW</title>
+    <meta
+      name="description"
+      content="A personal digital yearbook telling the story of 2026 — college, projects, Smart India Hackathon, Delhi travels, growth, and 2027 ambitions."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#050507] text-zinc-100 antialiased selection:bg-amber-400/30 selection:text-amber-100">
+    <div id="root"></div>
+    <div
+      id="file-protocol-notice"
+      role="alert"
+      style="display: none; max-width: 38rem; margin: 15vh auto; padding: 2rem; font: 16px/1.6 system-ui, sans-serif; color: #f4f4f5; background: #111113; border: 1px solid #3f3f46; border-radius: 1rem;"
+    >
+      <h1 style="margin: 0 0 0.75rem; font-size: 1.5rem;">Run this app with Vite</h1>
+      <p>Opening <code>index.html</code> directly won't load the app. In this folder, open a terminal and run:</p>
+      <pre style="padding: 1rem; overflow-x: auto; background: #050507; border-radius: 0.5rem;"><code>npm.cmd install
+npm.cmd run dev</code></pre>
+      <p>Then open the local address printed by Vite (usually <code>http://localhost:5173</code>).</p>
+    </div>
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.getElementById('file-protocol-notice').style.display = 'block';
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
